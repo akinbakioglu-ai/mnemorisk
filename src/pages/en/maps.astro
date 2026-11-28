@@ -4,18 +4,17 @@ import { href } from '../../data/site.js';
 ---
 <SiteLayout title="Maps and spatial analysis" description="MNEMORISK spatial analysis and planned data layers.">
   <div class="wrap">
-    <div class="lab-breadcrumb"><a href={href('en/')}>Home</a><span>›</span> Research <span>›</span> Maps</div>
+    <div class="lab-breadcrumb"><a href={href('en/')}>Home</a><span>›</span> Project <span>›</span> Maps</div>
     <header class="lab-heading">
       <div><div class="eyebrow">MNEMORISK / DATA LAB</div><h1>Maps and spatial analysis</h1><p>We investigate the spatial patterns of collective memory, risk perception and disaster preparedness in Erzincan.</p></div>
       <span class="phase">RESEARCH IN PROGRESS</span>
     </header>
     <section class="dashboard" aria-label="Spatial analysis interface">
       <aside class="lab-sidebar">
-        <div class="sidebar-head">RESEARCH SECTIONS</div>
-        <a href={href('en/research/')}>◫ <span>Research yöntemi</span> ↗</a>
+        <div class="sidebar-head">PROJECT SECTIONS</div>
         <a class="selected" aria-current="page" href={href('en/maps/')}>▦ <span>Maps</span></a>
-        <a href="#katmanlar">◈ <span>Data layers</span> ↓</a>
-        <a href="#ciktilar">▤ <span>Expected outputs</span> ↓</a>
+        <a href="#layers">◈ <span>Data layers</span> ↓</a>
+        <a href="#outputs">▤ <span>Expected outputs</span> ↓</a>
         <a href={href('en/publications/')}>▧ <span>Publications</span> ↗</a>
       </aside>
       <div class="dashboard-center">
@@ -36,7 +35,7 @@ import { href } from '../../data/site.js';
         </div>
         <div class="map-bottom"><span>Actual GIS layers will be added after research findings have been verified.</span><span>MNEMORİSK</span></div>
       </div>
-      <aside class="lab-inspector" id="katmanlar">
+      <aside class="lab-inspector" id="layers">
         <div class="sidebar-head">PLANNED DATA LAYERS</div>
         <p class="inspector-intro">Explore the indicators to be examined.</p>
         <div class="layers" role="group" aria-label="Descriptions of planned layers">
@@ -53,7 +52,7 @@ import { href } from '../../data/site.js';
         <p class="data-disclaimer">These selections do not change an actual risk layer on the map. Neighbourhood-level findings have not yet been published.</p>
       </aside>
     </section>
-    <section id="ciktilar" class="outcomes">
+    <section id="outputs" class="outcomes">
       <div><span class="eyebrow">RESEARCH OBJECTIVES</span><h2>Data-driven disaster planning that takes collective memory into account.</h2></div>
       <div class="outcome-list">
         <div><strong>01</strong><span>Develop a neighbourhood-level mnemonic social vulnerability map.</span></div>
