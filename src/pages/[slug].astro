@@ -5,6 +5,7 @@ export function getStaticPaths(){return Object.entries(sections).filter(([slug])
 const {data}=Astro.props;
 const isContact = Astro.params.slug === 'iletisim';
 const isTeam = Astro.params.slug === 'ekip';
+const isProject = Astro.params.slug === 'proje';
 ---
 <SiteLayout title={data.title} description={data.intro}>
   <div class="wrap">
@@ -69,12 +70,21 @@ const isTeam = Astro.params.slug === 'ekip';
           <div class="email-note"><span class="eyebrow">E-POSTA</span><a href="mailto:mnemorisk@gmail.com">mnemorisk@gmail.com</a></div>
         </aside>
       </section>
+    ) : isProject ? (
+      <div class="article-list project-article-list">
+        <article class="project-narrative">
+          {data.blocks.map(block => (
+            <>
+              {block.heading && <h2>{block.heading}</h2>}
+              <p>{block.text}</p>
+            </>
+          ))}
+        </article>
+      </div>
     ) : (
-      <>
-        <div class="article-list">
-          {data.blocks.map(block=><section class="article-row">{block.heading && <h2>{block.heading}</h2>}<p>{block.text}</p></section>)}
-        </div>
-      </>
+      <div class="article-list">
+        {data.blocks.map(block=><section class="article-row">{block.heading && <h2>{block.heading}</h2>}<p>{block.text}</p></section>)}
+      </div>
     )}
   </div>
   <style>
@@ -163,6 +173,13 @@ const isTeam = Astro.params.slug === 'ekip';
     .email-note a{font-size:16px}
     @media(max-width:800px){.contact-area{grid-template-columns:1fr;gap:28px;padding:30px 0 60px}.social-panel{padding:22px}}
     @media(max-width:540px){.contact-area{padding:26px 0 48px}.contact-form-wrap h2,.social-panel h2{font-size:29px}.social-panel{padding:18px}.contact-form textarea{min-height:120px}}
+    /* Proje sayfası: tek ve kesintisiz içerik alanı */
+    .project-article-list{padding:38px 0 85px}
+    .project-narrative{display:block;width:100%;max-width:none}
+    .project-narrative p{display:block;width:100%;max-width:none;font-size:17px;line-height:1.85;color:#526577;margin:0 0 25px;text-align:justify;text-justify:inter-word}
+    .project-narrative h2{font-size:clamp(21px,2.1vw,27px);line-height:1.3;letter-spacing:-.02em;color:#1e4058;margin:42px 0 15px}
+    .project-narrative p:last-child{margin-bottom:0}
+    @media(max-width:600px){.project-article-list{padding:26px 0 55px}.project-narrative p{font-size:16px;line-height:1.8;margin-bottom:21px}.project-narrative h2{margin-top:32px}}
     /* Metin alanlarında Word'deki iki yana yasla görünümü */
     .team-content p,
     .page-intro p,
