@@ -4,18 +4,17 @@ import { href } from '../data/site.js';
 ---
 <SiteLayout title="Haritalar ve mekânsal analizler" description="MNEMORİSK mekânsal analiz ve planlanan veri katmanları.">
   <div class="wrap">
-    <div class="lab-breadcrumb"><a href={href('')}>Ana sayfa</a><span>›</span> Araştırma <span>›</span> Haritalar</div>
+    <div class="lab-breadcrumb"><a href={href('')}>Ana sayfa</a><span>›</span> Proje <span>›</span> Haritalar</div>
     <header class="lab-heading">
       <div><div class="eyebrow">MNEMORİSK / VERİ LABORATUVARI</div><h1>Haritalar ve mekânsal analizler</h1><p>Erzincan’da toplumsal hafızanın, risk algısının ve afete hazırlığın mekânsal örüntülerini araştırıyoruz.</p></div>
       <span class="phase">ARAŞTIRMA SÜRÜYOR</span>
     </header>
     <section class="dashboard" aria-label="Mekânsal analiz arayüzü">
       <aside class="lab-sidebar">
-        <div class="sidebar-head">ARAŞTIRMA BÖLÜMLERİ</div>
-        <a href={href('arastirma/')}>◫ <span>Araştırma yöntemi</span> ↗</a>
+        <div class="sidebar-head">PROJE BÖLÜMLERİ</div>
         <a class="selected" aria-current="page" href={href('haritalar/')}>▦ <span>Haritalar</span></a>
-        <a href="#katmanlar">◈ <span>Veri katmanları</span> ↓</a>
-        <a href="#ciktilar">▤ <span>Beklenen çıktılar</span> ↓</a>
+        <a href="#layers">◈ <span>Veri katmanları</span> ↓</a>
+        <a href="#outputs">▤ <span>Beklenen çıktılar</span> ↓</a>
         <a href={href('yayinlar/')}>▧ <span>Yayınlar</span> ↗</a>
       </aside>
       <div class="dashboard-center">
@@ -36,7 +35,7 @@ import { href } from '../data/site.js';
         </div>
         <div class="map-bottom"><span>Gerçek CBS katmanları araştırma sonuçları doğrulandıktan sonra eklenecek.</span><span>MNEMORİSK</span></div>
       </div>
-      <aside class="lab-inspector" id="katmanlar">
+      <aside class="lab-inspector" id="layers">
         <div class="sidebar-head">PLANLANAN VERİ KATMANLARI</div>
         <p class="inspector-intro">Hangi göstergelerin değerlendirileceğini inceleyin.</p>
         <div class="layers" role="group" aria-label="Planlanan katmanların açıklamaları">
@@ -53,7 +52,7 @@ import { href } from '../data/site.js';
         <p class="data-disclaimer">Buradaki seçimler harita üzerindeki gerçek bir risk katmanını değiştirmez. Henüz mahalle sonuçları yayımlanmadı.</p>
       </aside>
     </section>
-    <section id="ciktilar" class="outcomes">
+    <section id="outputs" class="outcomes">
       <div><span class="eyebrow">ARAŞTIRMA HEDEFLERİ</span><h2>Veriye dayalı, toplumsal hafızayı gözeten afet planlaması.</h2></div>
       <div class="outcome-list">
         <div><strong>01</strong><span>Mahalle düzeyinde hafıza temelli sosyal zarar görebilirlik haritası geliştirmek.</span></div>
