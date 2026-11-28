@@ -25,7 +25,7 @@ export const sections = {
     {heading:'Hafıza temelli sosyal zarar görebilirlik',text:'Amaç, fiziksel tehlike göstergeleri ile toplumsal hafıza, risk algısı ve hazırlık düzeyleri arasındaki ilişkiyi mekânsal olarak incelemektir.'},
     {heading:'Henüz sonuç haritası yayımlanmadı',text:'Bu ön tasarımda araştırma sonucu, mahalle skoru veya risk sınıflaması gösterilmiyor. Veri toplama ve analiz süreci ilerledikçe doğrulanmış çıktılar eklenecek.'}
   ]},
-  yayinlar:{eyebrow:'YAYINLAR & HABERLER',title:'Araştırmadan notlar ve yayınlar.',intro:'Makaleler, bildiriler, raporlar, saha notları ve proje duyuruları burada bir araya gelecek.',blocks:[
+  yayinlar:{eyebrow:'YAYINLAR & HABERLER',title:'Araştırmadan notlar ve yayınlar.',intro:'Makaleler, bildiriler, raporlar, saha notları ve proje duyuruları.',blocks:[
     {heading:'Yayın arşivi',text:'İlk araştırma çıktıları hazırlandığında bibliyografik bilgiler, açık erişim bağlantıları ve indirilebilir belgeler eklenecek.'},
     {heading:'Proje günlüğü',text:'Saha çalışması, toplantılar ve kamuya açık etkinliklerle ilgili güncellemeler yayımlanacak.'}
   ]},
