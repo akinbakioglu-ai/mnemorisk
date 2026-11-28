@@ -72,7 +72,7 @@ const isTeam = Astro.params.slug === 'ekip';
     ) : (
       <>
         <div class="article-list">
-          {data.blocks.map(block=><section class="article-row"><h2>{block.heading}</h2><p>{block.text}</p></section>)}
+          {data.blocks.map(block=><section class="article-row">{block.heading && <h2>{block.heading}</h2>}<p>{block.text}</p></section>)}
         </div>
       </>
     )}
