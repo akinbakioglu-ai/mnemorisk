@@ -29,7 +29,7 @@ export const sections = {
     {heading:'Yayın arşivi',text:'İlk araştırma çıktıları hazırlandığında bibliyografik bilgiler, açık erişim bağlantıları ve indirilebilir belgeler eklenecek.'},
     {heading:'Proje günlüğü',text:'Saha çalışması, toplantılar ve kamuya açık etkinliklerle ilgili güncellemeler yayımlanacak.'}
   ]},
-  ekip:{eyebrow:'EKİP',title:'Araştırma ekibi.',intro:'MNEMORİSK araştırma ekibinin yürütücüsü ve proje çalışmalarını koordine eden akademik kadro.',member:{
+  ekip:{eyebrow:'EKİP',title:'Mnemorisk araştırma ekibi',intro:'',member:{
     name:'Doç. Dr. Akın Bakioğlu',
     role:'Proje Yürütücüsü',
     institution:'Erzincan Binali Yıldırım Üniversitesi · Fen-Edebiyat Fakültesi · Sosyoloji Bölümü',
