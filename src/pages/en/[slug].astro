@@ -13,7 +13,7 @@ const pages = {
     ['Publication archive', 'Bibliographic details, open-access links and downloadable documents will be added as research outputs become available.'],
     ['Project updates', 'Updates on fieldwork, meetings and public events will be shared in this section.']
   ]},
-  team: {title:'Research Team',eyebrow:'TEAM',heading:'Research team.',intro:'The academic team and project scholars contributing to MNEMORISK.',members:[
+  team: {title:'Research Team',eyebrow:'TEAM',heading:'Mnemorisk Research Team',intro:'',members:[
     {name:'Assoc. Prof. Dr. Akın Bakioğlu',role:'Principal Investigator',institution:'Department of Sociology, Faculty of Arts and Sciences, Erzincan Binali Yıldırım University',image:'/akin-bakioglu.png',bio:[
       'Akın Bakioğlu is a faculty member in the Department of Sociology at the Faculty of Arts and Sciences, Erzincan Binali Yıldırım University. He completed his undergraduate and master’s degrees at Süleyman Demirel University and his PhD at Ankara University in 2019. Based on his doctoral dissertation, his book Büyük Madenci Yürüyüşü: Zonguldak’ın Büyük Grevi (1990–1991) was published by İletişim Publications in 2022.',
       'His academic work focuses primarily on the sociology of labour and class, as well as industrial sociology, migration, urban sociology, digital capitalism, platform labour, collective memory and disaster sociology. From a historical and critical sociological perspective, his research examines the relationships between the transformation of labour processes, class relations, spatial inequalities and social change.',
@@ -38,7 +38,7 @@ const isProject = Astro.params.slug === 'project';
 ---
 <SiteLayout title={page.title} description={page.intro}>
   <div class="wrap">
-    <section class="page-intro"><div class="eyebrow">{page.eyebrow}</div><h1>{page.heading}</h1><p>{page.intro}</p></section>
+    <section class="page-intro"><div class="eyebrow">{page.eyebrow}</div><h1>{page.heading}</h1>{page.intro && <p>{page.intro}</p>}</section>
     {isContact ? (
       <section class="contact-area">
         <div class="contact-form-wrap">
