@@ -1,61 +1,72 @@
 ---
 import SiteLayout from '../../layouts/SiteLayout.astro';
 ---
-<SiteLayout title="Privacy and Personal Data" description="Information about MNEMORISK contact form and the optional visitor analytics.">
-<div class="wrap">
-  <section class="page-intro"><div class="eyebrow">PRIVACY / DATA PROTECTION</div><h1>Privacy and personal data protection</h1><p>Current contact services and future, currently disabled website analytics are described separately.</p></section>
-  <article class="privacy-content">
-    <section>
-      <h2>1. Project and identity of the data controller</h2>
-      <p>MNEMORISK is a research project conducted at Erzincan Binali Yıldırım University and awarded support under the TÜBİTAK 1001 Programme (project no. 226K193). Associate Professor Akın Bakioğlu, the principal investigator, coordinates the website's technical and editorial operation. Contact: <a href="mailto:mnemorisk@gmail.com">mnemorisk@gmail.com</a>.</p>
-      <p><strong>Data controller:</strong> Associate Professor Akın Bakioğlu. I determine the purposes and means of processing for the website's contact form and the proposed website analytics. Requests concerning personal data can be directed to <a href="mailto:mnemorisk@gmail.com">mnemorisk@gmail.com</a>. This notice does not replace any separate institutional or ethics arrangements applicable to the project's surveys and interviews.</p>
+<SiteLayout title="Privacy Notice" description="Privacy notice for the MNEMORISK website, contact form and optional visitor statistics under Turkish Law No. 6698.">
+  <div class="wrap">
+    <section class="page-intro">
+      <div class="eyebrow">PRIVACY / DATA PROTECTION</div>
+      <h1>Privacy Notice</h1>
+      <p>This notice is provided under Article 10 of the Turkish Personal Data Protection Law No. 6698 (KVKK) and the Communiqué on the Procedures and Principles for Fulfilling the Obligation to Inform, for visitors to mnemorisk.org. It covers only this website, its contact form and visitor statistics. Separate information and consent documents are used for participants in the project's surveys and interviews.</p>
     </section>
-    <section>
-      <h2>2. Current contact form: information and purposes</h2>
-      <p>If you choose to send a message, the form collects your <strong>name, email address, selected subject and message</strong> to receive, consider and respond to your enquiry. FormSubmit and network providers may separately process technical connection information, including IP addresses and browser/request logs, in delivering and securing the form. These are not saved to the MNEMORISK visitor-analytics database.</p>
-      <p>Form information is collected directly from you when you submit the electronic form. For receiving, handling and responding to enquiries, the processing basis is <strong>legitimate interests under Article 5(2)(f) of Turkish Law No. 6698</strong>, provided that processing does not prejudice the individual's fundamental rights and freedoms. Form submission is not presented as separate explicit consent.</p>
-      <p>Alternatively, email <a href="mailto:mnemorisk@gmail.com">mnemorisk@gmail.com</a>. Do not include identity documents, national ID numbers, health information, confidential material about research participants or sensitive third-party information.</p>
-    </section>
-    <section>
-      <h2>3. Service providers and transfers abroad</h2>
-      <p>The website is hosted on <strong>GitHub Pages</strong>. <strong>Cloudflare</strong> provides domain and analytics infrastructure. Contact form submissions go directly to <a href="https://formsubmit.co/" target="_blank" rel="noopener noreferrer">FormSubmit</a> and are then forwarded to the project mailbox. Form fields and associated technical connection information may be processed by those providers; the email provider may also handle received messages.</p>
-      <p><strong>MNEMORISK does not separately send contact messages abroad as a research dataset.</strong> However, submitting the contact form necessarily transmits the supplied information to the FormSubmit service. The countries in which FormSubmit, GitHub Pages, Cloudflare and the email provider process operational or security-related personal information have not been independently verified for each service. It would therefore be misleading to claim that no personal data can be transferred abroad. If processing involves an international transfer, the conditions of <strong>Article 9 of Law No. 6698</strong> apply. See the <a href="https://www.kvkk.gov.tr/Icerik/8143/Kisisel-Verilerin-Yurt-Disina-Aktarilmasi-Rehberi" target="_blank" rel="noopener noreferrer">Authority's guide on international transfers (in Turkish)</a>.</p>
-    </section>
-    <section>
-      <h2>4. Retention and deletion</h2>
-      <p><a href="https://formsubmit.co/help" target="_blank" rel="noopener noreferrer">FormSubmit states in its published documentation</a> that it retains submissions for 30 days. This is the provider's statement and does not imply that logs or copies held elsewhere have the same retention period.</p>
-      <p>Messages are retained in the project mailbox to reply to enquiries and handle necessary follow-up; unnecessary correspondence is deleted when no longer needed. Under normal circumstances, the target retention period is <strong>no more than one year after the correspondence ends</strong>. Because the mailbox, deleted-items folder and service backups may have different retention processes, immediate removal of every copy is not claimed. Records may be retained longer where required by law or in connection with disputes. Contact messages are not maintained as a permanent research-participant dataset.</p>
-    </section>
-    <section>
-      <h2>5. Cookies and optional website analytics</h2>
-      <p><strong>MNEMORISK's website analytics runs only after the visitor actively opts in.</strong> The website does not currently use its own advertising or analytics cookies or a persistent identifier linking visits across days. Third-party verification screens used by the contact service, and the security and operational systems of service providers, may use their own cookies or network logs; this notice does not claim that all providers process no data.</p>
-      <p>With an affirmative choice, the analytics system records: page path and timestamp, country and broad region code, referring domain, device category, browser and content language, restricted campaign tags, internal navigation, scroll depth, estimated active viewing duration, download activity and external-link click categories/targets. It is not designed to store complete URL query strings, fragments, free-form text, form content, raw IP addresses or precise locations in the analytics database.</p>
-      <p>The system computes a <strong>daily HMAC-based identifier</strong> from the connection's IP address and browser information without writing the raw IP to the analytics database. The identifier is programmed to be cleared within <strong>14 days</strong> after daily processing; detailed event data has a <strong>180-day</strong> retention ceiling, followed by summary data. The HMAC identifier must not be represented as anonymous personal data, and absence of a persistent cross-visit identifier does not eliminate data-protection obligations.</p>
-      <p>The analytics client does not write analytics identifiers to cookies, localStorage or sessionStorage. The separate consent preference (accepted or rejected) is stored in the browser's localStorage so the visitor need not answer the same question repeatedly; it is not used to track browsing. A temporary random page-view identifier exists in browser memory, while sessions are calculated on the server. The design respects <strong>Global Privacy Control</strong>. Data is not used for advertising targeting or made available on a public dashboard. Weekly and monthly reports contain aggregated statistics; the separate private GitHub archive stores only aggregated monthly CSV data.</p>
-      <p><strong>Analytics is optional.</strong> Analytics does not start until the visitor actively chooses “Accept analytics”. The equally visible “Reject analytics” choice leaves the site fully usable; the choice can later be changed through “Analytics preferences” in the footer. Silence, browsing or dismissing a panel is not considered consent. An analytics preference does not itself satisfy separate legal obligations that may apply to international transfers under Article 9. Being cookie-free alone does not settle the question of consent. See the <a href="https://www.kvkk.gov.tr/Icerik/7275/2022-229" target="_blank" rel="noopener noreferrer">Authority's decision 2022/229 concerning analytics cookies (in Turkish)</a>.</p>
-    </section>
-    <section>
-      <h2>6. Your rights and submitting a request</h2>
-      <p>Under Article 11 of Law No. 6698, you have rights including learning whether your personal data is processed, requesting information on processing, learning the purposes and recipients of data, and requesting rectification or erasure where legal conditions are met.</p>
-      <p>Under Article 13, validly submitted requests must be answered <strong>within 30 days at the latest</strong>. Formal requests can be submitted in writing or through recognized methods such as registered electronic mail (KEP), qualified electronic signature, mobile signature or an email address previously provided to and registered with the controller. The relevant identification, contact and request details must be supplied through the legally appropriate channel. <strong>Do not send identity documents or national ID numbers through the ordinary contact form.</strong> Contact <a href="mailto:mnemorisk@gmail.com">mnemorisk@gmail.com</a> to identify an appropriate application channel.</p>
-      <p><a href="https://www.kvkk.gov.tr/Icerik/2046/Ilgili-Kisiler-Tarafindan-Yapilan-Basvurularin-Cevaplanmasi-Yukumlulugu" target="_blank" rel="noopener noreferrer">Authority guidance on responding to requests (in Turkish)</a>.</p>
-    </section>
-    <section>
-      <h2>7. Scope and updates</h2>
-      <p>This notice concerns only the website, contact form and proposed website analytics. It does not replace the information notices, research ethics procedures or consent processes for the project's surveys, interviews or fieldwork.</p>
-      <p>Changes and the latest revision date will appear on this page. Official sources: <a href="https://www.kvkk.gov.tr/Icerik/2033/Aydinlatma-Yukumlulugu-" target="_blank" rel="noopener noreferrer">Information obligation</a>, <a href="https://www.kvkk.gov.tr/Icerik/4132/aydinlatma-yukumlulugunun-yerine-getirilmesinde-uyulacak-usul-ve-esaslar-hakkinda-teblig" target="_blank" rel="noopener noreferrer">Information Notice Communiqué</a>, and <a href="https://www.kvkk.gov.tr/Icerik/2053/Yurtdisina-Aktarim" target="_blank" rel="noopener noreferrer">International transfers</a> (in Turkish).</p>
-    </section>
-    <p class="updated">Last updated: 25 November 2026 · Existing services and proposed analytics are described separately.</p>
-  </article>
-</div>
-<style>
-.privacy-content{max-width:920px;padding:28px 0 78px}
-.privacy-content section{padding:22px 0;border-bottom:1px solid #dce5eb}
-.privacy-content section:first-child{padding-top:5px}
-.privacy-content h2{font-size:clamp(20px,2.2vw,25px);line-height:1.3;color:#173c55;letter-spacing:-.02em;margin:0 0 12px}
-.privacy-content p{font-size:16px;line-height:1.85;color:#4b6173;margin:0 0 13px}
-.privacy-content a{color:#15577c;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
-.updated{color:#788b9a!important;font-size:12px!important;margin-top:25px!important}
-@media(max-width:600px){.privacy-content{padding:18px 0 55px}.privacy-content section{padding:20px 0}.privacy-content p{font-size:15px;line-height:1.75}}
-</style>
+    <article class="privacy-content">
+      <section>
+        <h2>1. Data controller</h2>
+        <p>MNEMORISK is a research project conducted at Erzincan Binali Yıldırım University and funded by TÜBİTAK under the 1001 Programme (Project No. 226K193). The data controller for personal data processed through this website is the Principal Investigator, Assoc. Prof. Akın Bakioğlu. Contact: <a href="mailto:mnemorisk@gmail.com">mnemorisk@gmail.com</a></p>
+      </section>
+      <section>
+        <h2>2. Contact form</h2>
+        <p><em>Data processed:</em> the name, email address, subject and message you enter in the form. When you submit the form, service providers may also process technical connection data such as your IP address and browser information.</p>
+        <p><em>Purpose:</em> to receive, review and reply to your message.</p>
+        <p><em>Method of collection and legal basis:</em> the data are collected electronically and directly from you when you submit the form. The legal basis is legitimate interest in responding to enquiries under Article 5(2)(f) of the KVKK.</p>
+        <p>You do not have to use the form; you can write directly to <a href="mailto:mnemorisk@gmail.com">mnemorisk@gmail.com</a>. Please do not include your national ID number, health data or information about other people in your message.</p>
+      </section>
+      <section>
+        <h2>3. Service providers and international transfers</h2>
+        <p>The website is hosted on GitHub Pages. Cloudflare services are used for the domain name and visitor statistics. The contact form is forwarded through the FormSubmit service to the project mailbox, which runs on Google infrastructure. These providers may operate servers outside Türkiye, so your data may be transferred abroad when you submit the form. Article 9 of the KVKK applies to such transfers. Apart from these providers, data received through the form or by email are not shared with any person or organisation and are not added to research datasets.</p>
+      </section>
+      <section>
+        <h2>4. Retention</h2>
+        <p>According to FormSubmit, submissions are kept for 30 days. Correspondence in the project mailbox is deleted no later than one year after the exchange ends. This period may be extended where a legal obligation or dispute requires it. Backup and deleted-item copies held by service providers are removed at the end of each provider's own retention period.</p>
+      </section>
+      <section>
+        <h2>5. Visitor statistics and cookies</h2>
+        <p>The website does not use advertising cookies or persistent identifiers that link visits to one another. Visitor statistics are collected only if you select "Allow statistics". Continuing to use the site or closing the notice does not count as consent. You can change your choice at any time through the "Analytics preferences" link at the bottom of each page. The legal basis for this processing is your explicit consent (KVKK Article 5(1)).</p>
+        <p><em>Recorded if you consent:</em> pages viewed, date and time, country and broad region, referring domain, device and browser type, language, scroll depth and viewing time, file downloads and clicks on external links.</p>
+        <p><em>Not recorded:</em> full IP address, form content, precise location.</p>
+        <p><em>Retention:</em> a daily hashed value derived from IP and browser information is deleted within 14 days at the latest. Detailed records are kept for 180 days, after which only aggregated data are retained.</p>
+        <p>Your choice is stored only in your browser's local storage (localStorage), so that you are not asked again. Global Privacy Control signals are respected. Statistics are not used for advertising and are not published.</p>
+      </section>
+      <section>
+        <h2>6. Your rights</h2>
+        <p>Under Article 11 of the KVKK, you may apply to the data controller to:</p>
+        <ul>
+          <li>learn whether your personal data are processed and, if so, request information about the processing;</li>
+          <li>learn the purpose of the processing and whether the data are used in line with that purpose;</li>
+          <li>know the third parties in Türkiye or abroad to whom your data are transferred;</li>
+          <li>request the correction of incomplete or inaccurate data and, where the legal conditions are met, their erasure or destruction, and request that these actions be notified to the third parties to whom the data were transferred;</li>
+          <li>object to a result against you arising exclusively from automated analysis of your data;</li>
+          <li>claim compensation for damage caused by unlawful processing.</li>
+        </ul>
+        <p>You may submit your request in writing, by registered electronic mail (KEP), with a secure electronic or mobile signature, or from an email address you have previously notified to the data controller and that is registered in its records. Requests are concluded within 30 days at the latest and, as a rule, free of charge. Please do not send identity documents through the contact form.</p>
+      </section>
+      <section>
+        <h2>7. Updates</h2>
+        <p>Changes to this notice will be published on this page.</p>
+        <p class="updated">Last updated: 30 November 2026</p>
+      </section>
+    </article>
+  </div>
+  <style>
+    .privacy-content{max-width:920px;padding:28px 0 78px}
+    .privacy-content section{padding:22px 0;border-bottom:1px solid #dce5eb}
+    .privacy-content section:first-child{padding-top:5px}
+    .privacy-content h2{font-size:clamp(20px,2.2vw,25px);line-height:1.3;color:#173c55;letter-spacing:-.02em;margin:0 0 12px}
+    .privacy-content p,.privacy-content li{font-size:16px;line-height:1.85;color:#4b6173}
+    .privacy-content p{margin:0 0 13px}
+    .privacy-content ul{margin:0 0 20px;padding-left:26px}
+    .privacy-content li{padding-left:3px;margin-bottom:8px}
+    .privacy-content a{color:#15577c;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+    .updated{color:#788b9a!important;font-size:12px!important;margin-top:16px!important}
+    @media(max-width:600px){.privacy-content{padding:18px 0 55px}.privacy-content section{padding:20px 0}.privacy-content p,.privacy-content li{font-size:15px;line-height:1.75}}
+  </style>
 </SiteLayout>
