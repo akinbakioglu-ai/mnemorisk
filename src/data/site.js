@@ -76,7 +76,7 @@ export const sections = {
     image:'/S%C3%9CMEYYE%20TURAK.png',
     bio:['Sümeyye Turak, Erzincan Binali Yıldırım Üniversitesi Sosyoloji Bölümü yüksek lisans öğrencisidir. Çalışmalarını toplumsal hafıza ve afet sosyolojisi alanlarında sürdürmektedir.']
   },blocks:[]},
-  iletisim:{eyebrow:'İLETİŞİM',title:'MNEMORİSK ile iletişim.',intro:'Araştırmaya ilişkin sorular, akademik iş birlikleri ve kurumsal talepler için iletişim bilgileri burada yayımlanacak.',blocks:[
+  iletisim:{eyebrow:'İLETİŞİM',title:'MNEMORİSK ile iletişim.',intro:'Araştırmaya ilişkin sorularınız, akademik iş birliği önerileriniz ve kurumsal talepleriniz için aşağıdaki formu kullanabilir ya da bize doğrudan e-posta gönderebilirsiniz.',blocks:[
     {heading:'İletişim bilgileri hazırlanıyor',text:'Resmî proje e-posta adresi ve uygun iletişim kanalları netleştiğinde bu alan güncellenecek.'},
     {heading:'Kurumsal bağlam',text:'Proje Erzincan Binali Yıldırım Üniversitesi bünyesinde yürütülmektedir.'}
   ]}
