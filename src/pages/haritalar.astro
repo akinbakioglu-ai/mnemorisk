@@ -6,7 +6,7 @@ import { href } from '../data/site.js';
   <div class="wrap">
     <div class="lab-breadcrumb"><a href={href('')}>Ana sayfa</a><span>›</span> Haritalar</div>
     <header class="lab-heading">
-      <div><div class="eyebrow">MNEMORİSK / VERİ LABORATUVARI</div><h1>Haritalar ve mekânsal analizler</h1><p>Erzincan’da toplumsal hafızanın, risk algısının ve afete hazırlığın mekânsal örüntülerini araştırıyoruz.</p></div>
+      <div><div class="eyebrow">MNEMORİSK / VERİ LABORATUVARI</div><h1>Haritalar ve mekânsal analizler</h1><p>Erzincan'da toplumsal hafızanın, risk algısının, sosyoekonomik kırılganlığın ve fiziksel tehlikenin mekânsal örüntülerini araştırıyoruz.</p></div>
       <span class="phase">ARAŞTIRMA SÜRÜYOR</span>
     </header>
     <section class="dashboard" aria-label="Mekânsal analiz arayüzü">
@@ -41,7 +41,7 @@ import { href } from '../data/site.js';
         <div class="layers" role="group" aria-label="Planlanan katmanların açıklamaları">
           <button class="layer active" type="button" data-layer="memory" aria-pressed="true"><span class="layer-dot blue"></span>Toplumsal hafıza</button>
           <button class="layer" type="button" data-layer="risk" aria-pressed="false"><span class="layer-dot orange"></span>Risk algısı</button>
-          <button class="layer" type="button" data-layer="prep" aria-pressed="false"><span class="layer-dot green"></span>Afete hazırlık</button>
+          <button class="layer" type="button" data-layer="socioeconomic" aria-pressed="false"><span class="layer-dot green"></span>Sosyoekonomik kırılganlık</button>
           <button class="layer" type="button" data-layer="physical" aria-pressed="false"><span class="layer-dot gray"></span>Fiziksel göstergeler</button>
         </div>
         <div class="layer-detail" aria-live="polite">
@@ -65,7 +65,7 @@ import { href } from '../data/site.js';
     const details = {
       memory:{title:'Toplumsal hafıza',description:'Doğrudan deprem deneyimi ve kuşaklar arasında aktarılan anlatıların incelenmesi planlanıyor.'},
       risk:{title:'Risk algısı',description:'Yaşanılan yerin güvenliğine ve olası deprem etkilerine ilişkin öznel değerlendirmeler araştırılacak.'},
-      prep:{title:'Afete hazırlık',description:'Hanelerin hazırlık davranışları, bilgiye erişimi ve harekete geçme imkânları değerlendirilecek.'},
+      socioeconomic:{title:'Sosyoekonomik kırılganlık',description:'Mahallelerin nüfus ve hane yapısına ilişkin resmî verilere dayanan sosyoekonomik göstergelerinin haritalanması planlanıyor.'},
       physical:{title:'Fiziksel göstergeler',description:'Zemin, fay ve yapı stoku gibi mekânsal veriler, uygun kaynak ve ölçekte sosyal göstergelerle birlikte analiz edilecek.'}
     };
     const title=document.querySelector('#layer-title');
