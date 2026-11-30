@@ -18,6 +18,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Generate 1200x630 PNG social sharing card from the SVG artwork
+        run: |
+          python -m pip install --quiet cairosvg
+          mkdir -p public/assets
+          python -c "import cairosvg; cairosvg.svg2png(url='public/assets/paylasim-karti.svg',write_to='public/assets/paylasim-karti.png',output_width=1200,output_height=630)"
       - name: Stage optional analytics client (loaded only after consent)
         run: cp analytics/client.js public/analytics-client.js
       - run: npm install
