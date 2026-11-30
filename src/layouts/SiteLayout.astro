@@ -11,6 +11,24 @@ const section = current.replace(/^\/|\/$/g, '').split('/').filter(Boolean)[isEng
 const targetSection = isEnglish ? (routePairs[section] || '') : (Object.keys(routePairs).find(key => routePairs[key] === section) || '');
 const languageTarget = section === 'kvkk' ? href(isEnglish ? 'kvkk/' : 'en/kvkk/') : href(isEnglish ? (targetSection ? targetSection + '/' : '') : (targetSection ? 'en/' + targetSection + '/' : 'en/'));
 const languageLabel = isEnglish ? 'TR' : 'EN';
+// Bilingual routes and share metadata. Each localized page has a self-referencing canonical.
+const siteOrigin = 'https://mnemorisk.org';
+const pageMap = [
+  {tr:'',en:'',trTitle:'MNEMORİSK · Hafıza ve Risk',enTitle:'MNEMORISK · Memory and Risk',trDesc:"Erzincan'da 1939 ve 1992 depremlerinin toplumsal hafızasını, risk algısını ve sosyal zarar görebilirliği inceleyen, TÜBİTAK tarafından desteklenen araştırma projesi.",enDesc:'A TÜBİTAK-funded research project on the collective memory of the 1939 and 1992 earthquakes, risk perception and social vulnerability in Erzincan, Türkiye.'},
+  {tr:'proje',en:'project',trTitle:'Proje · MNEMORİSK',enTitle:'Project · MNEMORISK',trDesc:'Projenin amacı, yöntemi ve beklenen çıktıları: 85 mahallede anket, derinlemesine görüşmeler ve CBS tabanlı Mnemonik Sermaye Endeksi.',enDesc:'Aims, methods and expected outputs: a survey in 85 neighbourhoods, in-depth interviews and a GIS-based Mnemonic Capital Index.'},
+  {tr:'haritalar',en:'maps',trTitle:'Haritalar · MNEMORİSK',enTitle:'Maps · MNEMORISK',trDesc:"Erzincan'da toplumsal hafıza, risk algısı ve afete hazırlığın mekânsal örüntülerine ilişkin planlanan haritalar ve veri katmanları.",enDesc:'Planned maps and data layers on the spatial patterns of collective memory, risk perception and disaster preparedness in Erzincan.'},
+  {tr:'yayinlar',en:'publications',trTitle:'Yayınlar & Haberler · MNEMORİSK',enTitle:'Publications & News · MNEMORISK',trDesc:'MNEMORİSK projesinin makaleleri, raporları ve proje haberleri.',enDesc:'Articles, reports and news from the MNEMORISK project.'},
+  {tr:'ekip',en:'team',trTitle:'Ekip · MNEMORİSK',enTitle:'Research Team · MNEMORISK',trDesc:'MNEMORİSK araştırma ekibi: proje yürütücüsü, araştırmacılar ve bursiyerler.',enDesc:'The MNEMORISK research team: principal investigator, co-investigators and research fellows.'},
+  {tr:'iletisim',en:'contact',trTitle:'İletişim · MNEMORİSK',enTitle:'Contact · MNEMORISK',trDesc:'Araştırma, akademik iş birliği ve kurumsal talepler için MNEMORİSK ile iletişim.',enDesc:'Contact MNEMORISK about the research, academic collaboration or institutional requests.'},
+  {tr:'kvkk',en:'kvkk',trTitle:'KVKK ve Gizlilik · MNEMORİSK',enTitle:'Privacy Notice · MNEMORISK',trDesc:'mnemorisk.org internet sitesine ilişkin KVKK aydınlatma ve gizlilik bilgilendirmesi.',enDesc:'Privacy notice for the mnemorisk.org website under Turkish data protection law (KVKK).'}
+];
+const pageInfo = pageMap.find(p => (isEnglish ? '/en/' + (p.en ? p.en + '/' : '') : '/' + (p.tr ? p.tr + '/' : '')) === current) ?? pageMap[0];
+const trURL = siteOrigin + '/' + (pageInfo.tr ? pageInfo.tr + '/' : '');
+const enURL = siteOrigin + '/en/' + (pageInfo.en ? pageInfo.en + '/' : '');
+const canonicalURL = isEnglish ? enURL : trURL;
+const shareTitle = isEnglish ? pageInfo.enTitle : pageInfo.trTitle;
+const shareDescription = isEnglish ? pageInfo.enDesc : pageInfo.trDesc;
+const shareImage = siteOrigin + '/assets/paylasim-karti.png';
 const projectSubtitle = isEnglish
   ? 'Mnemonic Social Vulnerability: Integrating Collective Memory into Disaster Risk Management and Spatial Modelling in Erzincan, Türkiye'
   : 'Hafıza Temelli Sosyal Zarar Görebilirlik: Erzincan’da Toplumsal Hafızanın Afet Risk Yönetimine Entegrasyonu ve Mekânsal Modellemesi';
@@ -21,8 +39,28 @@ const projectSubtitle = isEnglish
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <meta name="theme-color" content="#f6f8fa"/>
-<meta name="description" content={description}/>
-<title>{title === 'MNEMORİSK' ? (isEnglish ? 'MNEMORISK' : title) : `${title} — ${isEnglish ? 'MNEMORISK' : 'MNEMORİSK'}`}</title>
+<meta name="description" content={shareDescription}/>
+<title>{shareTitle}</title>
+<link rel="canonical" href={canonicalURL}/>
+<link rel="alternate" hreflang="tr" href={trURL}/>
+<link rel="alternate" hreflang="en" href={enURL}/>
+<link rel="alternate" hreflang="x-default" href={trURL}/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content={isEnglish ? 'MNEMORISK' : 'MNEMORİSK'}/>
+<meta property="og:locale" content={isEnglish ? 'en_GB' : 'tr_TR'}/>
+<meta property="og:locale:alternate" content={isEnglish ? 'tr_TR' : 'en_GB'}/>
+<meta property="og:url" content={canonicalURL}/>
+<meta property="og:title" content={shareTitle}/>
+<meta property="og:description" content={shareDescription}/>
+<meta property="og:image" content={shareImage}/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content={isEnglish ? 'MNEMORISK project logo and project title' : 'MNEMORİSK proje logosu ve proje başlığı'}/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@mnemorisk"/>
+<meta name="twitter:title" content={shareTitle}/>
+<meta name="twitter:description" content={shareDescription}/>
+<meta name="twitter:image" content={shareImage}/>
 <link rel="icon" href={href('favicon.svg')} type="image/svg+xml"/>
 <style is:global>
 :root{font-family:Arial,Helvetica,sans-serif;color:#172b3e;background:#f6f8fa;font-synthesis:none;--ink:#172b3e;--navy:#153c54;--line:#dde5eb;--muted:#607487;--accent:#bf674e}
