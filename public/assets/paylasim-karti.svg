@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="MNEMORİSK proje logosu ve proje başlığı">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f9fbfc"/><stop offset="1" stop-color="#e6f0f6"/></linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#b5cedd" stroke-width="1" opacity=".45"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="740" width="460" height="630" fill="url(#grid)"/>
+  <g fill="none" stroke="#7fa3b9" stroke-width="3" opacity=".7">
+    <path d="M745 60C820 125 825 222 900 220S1055 100 1200 170"/>
+    <path d="M730 210C826 160 880 345 1000 300S1110 260 1210 375"/>
+    <path d="M760 500C845 410 960 550 1030 450S1150 300 1230 340"/>
+    <path d="M880 0C800 160 950 290 900 440S1030 590 1110 640"/>
+  </g>
+  <g fill="none" stroke="#c27860" stroke-width="2.4" opacity=".85">
+    <circle cx="1024" cy="306" r="38"/><circle cx="1024" cy="306" r="72"/><circle cx="1024" cy="306" r="112"/>
+  </g>
+  <circle cx="1024" cy="306" r="12" fill="#b55e46"/>
+  <g fill="#215875"><circle cx="834" cy="166" r="9"/><circle cx="887" cy="395" r="9"/><circle cx="1115" cy="498" r="9"/></g>
+  <rect x="0" y="564" width="1200" height="66" fill="#123951"/>
+  <rect x="70" y="201" width="76" height="7" fill="#bb6b52"/>
+  <text x="70" y="148" font-family="DejaVu Sans,Arial,sans-serif" font-size="67" font-weight="bold" letter-spacing="-2" fill="#153c54">MNEMO<tspan fill="#ae5b44">RİSK</tspan></text>
+  <text x="70" y="275" font-family="DejaVu Sans,Arial,sans-serif" font-size="35" font-weight="bold" fill="#153c54">Hafıza Temelli Sosyal</text>
+  <text x="70" y="326" font-family="DejaVu Sans,Arial,sans-serif" font-size="35" font-weight="bold" fill="#153c54">Zarar Görebilirlik</text>
+  <text x="70" y="388" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" fill="#455f73">Erzincan’da Toplumsal Hafızanın Afet Risk Yönetimine</text>
+  <text x="70" y="421" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" fill="#455f73">Entegrasyonu ve Mekânsal Modellemesi</text>
+  <text x="70" y="607" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#e5edf3">Erzincan · Toplumsal hafıza · Afet sosyolojisi</text>
+</svg>
