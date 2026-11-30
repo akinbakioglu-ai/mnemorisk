@@ -18,12 +18,6 @@ import { href } from '../data/site.js';
     <div class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Erzincan_Views_across_town_in_2006_2873.jpg" target="_blank" rel="noopener noreferrer">Erzincan görünümü (2006) · Dosseman · CC BY-SA 4.0 · renk/kontrast uyarlaması</a></div>
   </section>
   <div class="wrap">
-    <section class="lab-stats" aria-label="Araştırmanın planlanan kapsamı">
-      <div class="lab-stat"><span class="stat-symbol" aria-hidden="true">◉</span><div><strong>85</strong><span>Çalışma kapsamındaki mahalle</span></div></div>
-      <div class="lab-stat"><span class="stat-symbol" aria-hidden="true">▱</span><div><strong>1.093</strong><span>Planlanan hane anketi</span></div></div>
-      <div class="lab-stat"><span class="stat-symbol" aria-hidden="true">◈</span><div><strong>3</strong><span>Araştırma aşaması</span></div></div>
-      <div class="lab-stat"><span class="stat-symbol" aria-hidden="true">◇</span><div><strong>1939 / 1992</strong><span>Erzincan’ın deprem hafızası</span></div></div>
-    </section>
     <section class="data-feature">
       <div class="feature-copy"><div class="eyebrow">VERİ LABORATUVARI / HAZIRLIK AŞAMASI</div><h2>Hafızadan mekânsal analize.</h2><p>Projenin hedefi, toplumsal hafızayı sosyal zarar görebilirlik haritalarına eklemek ve yerel afet planlamasına katkı sunabilecek göstergeler geliştirmek.</p><a class="button" href={href('haritalar/')}>Haritalar bölümünü keşfedin ↗</a></div>
       <div class="feature-graphic" role="img" aria-label="Henüz veri içermeyen, planlanan mekânsal analizleri temsil eden soyut veri ağı">
@@ -50,12 +44,6 @@ import { href } from '../data/site.js';
     .hero-primary:hover{background:#e4eef4}.hero-outline:hover{background:#204f6c}
     .photo-credit{position:absolute;bottom:12px;right:max(25px,calc((100vw - 1220px)/2));font-size:10px;color:#eaf0f4;opacity:.9;text-align:right}
     .photo-credit a{text-decoration:underline;text-underline-offset:2px}
-    .lab-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#fff;border:1px solid #dce5eb;border-top:0}
-    .lab-stat{display:flex;gap:12px;align-items:center;padding:27px 21px;min-width:0}
-    .lab-stat+.lab-stat{border-left:1px solid #dce5eb}
-    .stat-symbol{font-size:29px;color:#2c6687}
-    .lab-stat strong{display:block;font-size:clamp(21px,2vw,29px);letter-spacing:-.035em;white-space:nowrap}
-    .lab-stat div>span{font-size:12px;color:#6a7c8b;line-height:1.4}
     .lab-section{padding:73px 0;border-bottom:1px solid #dce5eb}
     .section-top{display:flex;justify-content:space-between;gap:25px;align-items:end}
     .lab-section h2,.data-feature h2{font-size:clamp(29px,3.4vw,43px);letter-spacing:-.04em;line-height:1.2;margin:13px 0 0;max-width:810px}
@@ -77,7 +65,7 @@ import { href } from '../data/site.js';
     .graphic-label{position:absolute;bottom:16px;left:18px;background:#ffffffeb;color:#416477;font-size:10px;letter-spacing:.04em;padding:8px}
     .empty-feed{margin-top:28px;border:1px solid #dce5eb;background:white;padding:29px}
     .empty-feed strong{font-size:19px}.empty-feed p{font-size:15px;color:#607487;line-height:1.6;margin-bottom:0}
-    @media(max-width:900px){.lab-stats{grid-template-columns:repeat(2,1fr)}.lab-stat:nth-child(3){border-left:0;border-top:1px solid #dce5eb}.lab-stat:nth-child(4){border-top:1px solid #dce5eb}.lab-cards{grid-template-columns:1fr}.lab-card{min-height:210px}.data-feature{grid-template-columns:1fr}.feature-graphic{min-height:250px}.section-top{align-items:start;flex-direction:column}}
-    @media(max-width:600px){.lab-hero{min-height:0}.hero-inside{padding:70px 0 85px}.lab-hero h1{font-size:clamp(35px,9vw,47px)}.lab-hero p{font-size:16px}.lab-kicker{font-size:10px}.hero-actions{flex-direction:column;align-items:stretch}.hero-actions a{justify-content:space-between}.photo-credit{right:16px;left:16px;font-size:9px}.lab-stat{padding:18px 12px;gap:7px}.stat-symbol{font-size:21px}.lab-stat strong{font-size:21px}.lab-stat div>span{font-size:11px}.lab-section{padding:50px 0}.section-lead{font-size:16px}.data-feature{margin-top:32px}.graphic-label{font-size:9px}}
+    @media(max-width:900px){.lab-cards{grid-template-columns:1fr}.lab-card{min-height:210px}.data-feature{grid-template-columns:1fr}.feature-graphic{min-height:250px}.section-top{align-items:start;flex-direction:column}}
+    @media(max-width:600px){.lab-hero{min-height:0}.hero-inside{padding:70px 0 85px}.lab-hero h1{font-size:clamp(35px,9vw,47px)}.lab-hero p{font-size:16px}.lab-kicker{font-size:10px}.hero-actions{flex-direction:column;align-items:stretch}.hero-actions a{justify-content:space-between}.photo-credit{right:16px;left:16px;font-size:9px}.lab-section{padding:50px 0}.section-lead{font-size:16px}.data-feature{margin-top:32px}.graphic-label{font-size:9px}}
   </style>
 </SiteLayout>
