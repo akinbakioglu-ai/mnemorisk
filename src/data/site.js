@@ -28,7 +28,7 @@ export const sections = {
   ]},
   yayinlar:{eyebrow:'YAYINLAR & HABERLER',title:'Araştırmadan notlar ve yayınlar.',intro:'Makaleler, bildiriler, raporlar, saha notları ve proje duyuruları.',blocks:[
     {heading:'Yayın arşivi',text:'İlk araştırma çıktıları hazırlandığında bibliyografik bilgiler, açık erişim bağlantıları ve indirilebilir belgeler eklenecek.'},
-    {heading:'Proje günlüğü',text:'Saha çalışması, toplantılar ve kamuya açık etkinliklerle ilgili güncellemeler yayımlanacak.'}
+    {heading:'Proje günlüğü',news:[{"date":"Kasım 2026","title":"Ekibe iki yüksek lisans bursiyeri katıldı","text":"Fırat Üniversitesi Coğrafya Anabilim Dalı yüksek lisans öğrencisi Yusuf Bulucu ve Erzincan Binali Yıldırım Üniversitesi Sosyoloji Anabilim Dalı yüksek lisans öğrencisi Sümeyye Turak, proje bursiyeri olarak çalışmaya başladı. Bursiyerler projenin saha, veri ve mekânsal analiz süreçlerinde görev alacak."},{"date":"1 Kasım 2026","title":"MNEMORİSK başladı","text":"TÜBİTAK 1001 programı kapsamında 226K193 numarasıyla desteklenen \"Hafıza Temelli Sosyal Zarar Görebilirlik: Erzincan'da Toplumsal Hafızanın Afet Risk Yönetimine Entegrasyonu ve Mekânsal Modellemesi\" başlıklı proje 1 Kasım 2026'da resmen başladı. Erzincan Binali Yıldırım Üniversitesi'nde yürütülen proje 21 ay sürecek. İlk aylarda anket formu ve örneklem planı hazırlanacak, kurumlardan ikincil veriler derlenecek."}]}
   ]},
   ekip:{eyebrow:'EKİP',title:'Mnemorisk Araştırma Ekibi',intro:'',member:{
     name:'Doç. Dr. Akın Bakioğlu',
