@@ -76,7 +76,7 @@ const isProject = Astro.params.slug === 'proje';
           {data.blocks.map(block => (
             <>
               {block.heading && <h2>{block.heading}</h2>}
-              <p>{block.text}</p>
+              {block.citation ? <p><em>{block.text.split('. Erzincan Binali')[0]}.</em>{' Erzincan Binali'+block.text.split('. Erzincan Binali')[1]}</p> : <p>{block.text}</p>}
             </>
           ))}
         </article>
