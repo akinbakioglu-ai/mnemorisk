@@ -82,7 +82,7 @@ const isProject = Astro.params.slug === 'proje';
       </div>
     ) : (
       <div class="article-list">
-        {data.blocks.map(block=><section class="article-row">{block.heading && <h2>{block.heading}</h2>}<p>{block.text}</p></section>)}
+        {data.blocks.map(block=><section class="article-row">{block.heading && <h2>{block.heading}</h2>}{block.text && <p>{block.text}</p>}{block.news && <div class="diary-list">{block.news.map(item=><article class="diary-item"><h3><span>{item.date} · </span>{item.title}</h3><p>{item.text}</p></article>)}</div>}</section>)}
       </div>
     )}
   </div>
@@ -172,6 +172,12 @@ const isProject = Astro.params.slug === 'proje';
     .email-note a{font-size:16px}
     @media(max-width:800px){.contact-area{grid-template-columns:1fr;gap:28px;padding:30px 0 60px}.social-panel{padding:22px}}
     @media(max-width:540px){.contact-area{padding:26px 0 48px}.contact-form-wrap h2,.social-panel h2{font-size:29px}.social-panel{padding:18px}.contact-form textarea{min-height:120px}}
+    .diary-list{display:grid;gap:24px;max-width:900px}
+    .diary-item{padding-bottom:24px;border-bottom:1px solid #dce5eb}
+    .diary-item:last-child{border-bottom:0;padding-bottom:0}
+    .diary-item h3{font-size:clamp(18px,2vw,23px);line-height:1.4;color:#1e4058;margin:0 0 12px}
+    .diary-item h3 span{color:#50738b}
+    .diary-item p{font-size:16px;line-height:1.75;color:#526577;margin:0;text-align:justify;text-justify:inter-word}
     /* Proje sayfası: tek ve kesintisiz içerik alanı */
     .project-article-list{padding:38px 0 85px}
     .project-narrative{display:block;width:100%;max-width:none}
