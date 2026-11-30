@@ -6,7 +6,7 @@ import { href } from '../../data/site.js';
   <div class="wrap">
     <div class="lab-breadcrumb"><a href={href('en/')}>Home</a><span>›</span> Maps</div>
     <header class="lab-heading">
-      <div><div class="eyebrow">MNEMORISK / DATA LAB</div><h1>Maps and spatial analysis</h1><p>We investigate the spatial patterns of collective memory, risk perception and disaster preparedness in Erzincan.</p></div>
+      <div><div class="eyebrow">MNEMORISK / DATA LAB</div><h1>Maps and spatial analysis</h1><p>We investigate the spatial patterns of collective memory, risk perception, socioeconomic vulnerability and physical hazard in Erzincan.</p></div>
       <span class="phase">RESEARCH IN PROGRESS</span>
     </header>
     <section class="dashboard" aria-label="Spatial analysis interface">
@@ -41,7 +41,7 @@ import { href } from '../../data/site.js';
         <div class="layers" role="group" aria-label="Descriptions of planned layers">
           <button class="layer active" type="button" data-layer="memory" aria-pressed="true"><span class="layer-dot blue"></span>Collective memory</button>
           <button class="layer" type="button" data-layer="risk" aria-pressed="false"><span class="layer-dot orange"></span>Risk perception</button>
-          <button class="layer" type="button" data-layer="prep" aria-pressed="false"><span class="layer-dot green"></span>Disaster preparedness</button>
+          <button class="layer" type="button" data-layer="socioeconomic" aria-pressed="false"><span class="layer-dot green"></span>Socioeconomic vulnerability</button>
           <button class="layer" type="button" data-layer="physical" aria-pressed="false"><span class="layer-dot gray"></span>Physical indicators</button>
         </div>
         <div class="layer-detail" aria-live="polite">
@@ -65,7 +65,7 @@ import { href } from '../../data/site.js';
     const details = {
       memory:{title:'Collective memory',description:'The study will examine direct earthquake experience and narratives passed down between generations.'},
       risk:{title:'Risk perception',description:'Subjective assessments of neighbourhood safety and potential earthquake impacts will be investigated.'},
-      prep:{title:'Disaster preparedness',description:'Household preparedness behaviours, access to information and capacity to take action will be assessed.'},
+      socioeconomic:{title:'Socioeconomic vulnerability',description:'Mapping of neighbourhood socioeconomic indicators based on official population and household data is planned.'},
       physical:{title:'Physical indicators',description:'Spatial data such as ground conditions, faults and building stock will be analysed alongside social indicators at appropriate scales.'}
     };
     const title=document.querySelector('#layer-title');
