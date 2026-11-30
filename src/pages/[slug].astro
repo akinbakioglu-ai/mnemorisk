@@ -9,7 +9,7 @@ const isProject = Astro.params.slug === 'proje';
 ---
 <SiteLayout title={data.title} description={data.intro}>
   <div class="wrap">
-    <section class="page-intro"><div class="eyebrow">{data.eyebrow}</div><h1>{data.title}</h1><p>{data.intro}</p></section>
+    <section class="page-intro"><div class="eyebrow">{data.eyebrow}</div><h1>{data.title}</h1>{data.intro && <p>{data.intro}</p>}</section>
     {isTeam ? (
       <section class="team-grid" aria-label="MNEMORİSK araştırma ekibi">
         {[data.member, data.member2, data.member3, data.member4, data.member5, data.member6].map((member) => (
