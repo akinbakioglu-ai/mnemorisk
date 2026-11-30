@@ -11,7 +11,7 @@
   const strings = isEnglish ? {
     title:'Optional site statistics',
     body:'May we measure site usage (pages, countries, reading time and clicks) to improve MNEMORISK? No ads or analytics cookies. You may decline.',
-    accept:'Accept analytics',reject:'Reject analytics',change:'Analytics preferences',saved:'Your analytics preference has been saved.'
+    accept:'Allow statistics',reject:'Reject analytics',change:'Analytics preferences',saved:'Your analytics preference has been saved.'
   } : {
     title:'İsteğe bağlı site istatistikleri',
     body:'MNEMORİSK\'i geliştirmek için sayfa ziyaretleri, ülkeler, okuma süreleri ve tıklamaları ölçmemize izin verir misiniz? Reklam takibi ve analitik çerez yoktur. Reddedebilirsiniz.',
